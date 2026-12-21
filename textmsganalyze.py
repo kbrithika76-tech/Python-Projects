@@ -1,3 +1,4 @@
+#------------TEXT MESSAGE ANALYZER---------
 a = input("Enter a paragraph: ")
 a = a.lower()
 for i in ".,!?;:'\"()-":
