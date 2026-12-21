@@ -1,3 +1,4 @@
+#------STUDENT COURSE REGISTERATION SYSTEM--------
 students = {}
 names = []
 while True:
